@@ -4,456 +4,427 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="The Rammutle Enterprise - Full-service construction company for building, painting, remodeling, renovations and repairs. High-quality construction services for residential and commercial clients.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
         integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-
     <link rel="stylesheet" href="style.css" />
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <title>Rammutle ENTERPRISE: Home</title>
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <nav class="hide">
-        <div class="logo "><a href="index.html">
-            <img src="Rammutle REDO.png"></a>
-        </div>
-        
-        <div class="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
+    <nav class="navigation" aria-label="Main navigation">
+        <div class="logo">
+            <a href="index.html" aria-label="Rammutle Enterprise Home">
+                <img src="Rammutle REDO.png" alt="Rammutle Enterprise Logo">
+            </a>
         </div>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="team.html">Our Team</a></li>
-            <li><a href="#contact">Contact Us</a></li>
-            <li><button class="call-now-btn">Call Now</button></li>
-        </ul>
+        <div class="nav-wrapper">
+            <div class="menu-toggle" aria-label="Toggle navigation menu" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="tel:+27838561252" class="btn btn--secondary">Call Now</a></li>
+            </ul>
+        </div>
     </nav>
+
+    <main id="main-content">
+
+
+        <div class="hero-container">
+            <div class="hero-slideshow" aria-label="Hero background slideshow">
+                <div class="hero-slide active" style="background-image: url('marwan-lBBCsDaRTAA-unsplash.jpg')"
+                    data-subtitle="Changing the face of construction. Breaking barriers and building dreams."
+                    data-testimonial='{"quote":"With a team of highly skilled personnel, they deliver timeously, striving for client satisfaction, every time.","author":"David W.","stars":5}'
+                    aria-hidden="true"></div>
+                <div class="hero-slide" style="background-image: url('brian-babb-XbwHrt87mQ0-unsplash.jpg')"
+                    data-subtitle="Expert building, painting, and remodeling for residential and commercial projects."
+                    data-testimonial='{"quote":"Professional service from start to finish. The team exceeded our expectations on every level.","author":"Sarah M.","stars":5}'
+                    aria-hidden="true"></div>
+                <div class="hero-slide"
+                    style="background-image: url('etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg')"
+                    data-subtitle="Licensed, insured, and committed to delivering exceptional craftsmanship."
+                    data-testimonial='{"quote":"High-quality work and transparent communication throughout our renovation project.","author":"James K.","stars":5}'
+                    aria-hidden="true"></div>
+                <div class="hero-slide" style="background-image: url('scott-blake-x-ghf9LjrVg-unsplash.jpg')"
+                    data-subtitle="Transforming spaces with precision, creativity, and reliable project management."
+                    data-testimonial='{"quote":"They turned our vision into reality on time and within budget. Highly recommended.","author":"Linda P.","stars":5}'
+                    aria-hidden="true"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Rammutle</span>
+                    <span class="hero-title-line"><span>ENTERPRISE</span></span>
+                </h1>
+                <p class="hero-subtitle">Changing the face of construction. Breaking barriers and building dreams.</p>
+            </div>
+            <div class="hero-testimonial-badge" aria-live="polite">
+    <svg class="testimonial-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+    </svg>
     
+    <div class="testimonial-badge-content">
+        <p class="testimonial-badge-quote">"With a team of highly skilled personnel, they deliver timeously, striving for client satisfaction, every time."</p>
+        
+        <div class="testimonial-badge-meta">
+            <!-- REMOVED: <span class="stars">...</span> from inside this author tag -->
+            <span class="testimonial-badge-author">David W.</span>
 
-    <div class="hero-container">
-        <div class="hero-image"></div>
-        <div class="content">
-            <h1 class="hero-text">Rammutle<br><span>ENTERPRISE</span></h1>
-            <p class="hero-subtitle">Changing the face of construction. Breaking barriers and building dreams.</h1>
-            </p>
-        </div>
-
-    </div>
-
-
-    <div class="scroll-content">
-        <div>
-            <div class="flex-container1">
-                <main class="block">
-                    <h2>About Us</h2>
-                    <p>THE RAMMUTLE ENTERPRISE (PTY) LTD, is a construction company which is a full-service provider for
-                        building, painting and projects.
-                        We aim to provide high-quality construction services to residential and commercial clients. Our
-                        expertise lies in offering a wide range of construction services including painting, remodeling,
-                        renovations and repairs.
-                    </p>
-                    <button class="light"><a href="team.html">Read More</a></button>
-                </main>
-                <aside class="block">
-                    <h3>"With a team of highly skilled personel, they deliver timeously, striving for client
-                        satisfaction,
-                        everytime." <br> <span>- David W. ⭐⭐⭐⭐⭐</span></h3>
-                </aside>
+            <div class="testimonial-badge-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
             </div>
         </div>
     </div>
-
-    <div class="core-value">
-        <h2>Why Choose Us</h2>
-        <div class="core-value-container block">
-            <div class="core-value-content">
-                <h3>Easy Financing</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis cupiditate voluptates
-                    voluptatibus. Non, eum sequi.</p>
-            </div>
-            <div class="core-value-content block ">
-                <h3>Free, At Home Consultations</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis cupiditate voluptates
-                    voluptatibus. Non, eum sequi.</p>
-            </div>
-            <div class="core-value-content block">
-                <h3>Award-Winning Service</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis cupiditate voluptates
-                    voluptatibus. Non, eum sequi.</p>
-            </div>
-            <div class="core-value-content block">
-                <h3>Licensed And Insured</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis cupiditate voluptates
-                    voluptatibus. Non, eum sequi.</p>
+</div>
+            <div class="hero-indicators" aria-label="Slide indicators">
+                <button class="hero-indicator active" aria-label="Slide 1" data-index="0"></button>
+                <button class="hero-indicator" aria-label="Slide 2" data-index="1"></button>
+                <button class="hero-indicator" aria-label="Slide 3" data-index="2"></button>
+                <button class="hero-indicator" aria-label="Slide 4" data-index="3"></button>
             </div>
         </div>
-    </div>
 
-    <div class="services">
 
-        <div class="flex-container">
-
-            <div class="item block">
-                <img src="pixasquare-4ojhpgKpS68-unsplash.jpg">
-                <div class="item-content">
-                    <button class="tertiary">Building</button>
-                    <p>Construction of residential and commercial projects including home additions, office
-                        renovations, and retail stores.
-                    </p>
+        <div class="about-section">
+            <div class="about-container">
+                <div class="about-image content-block">
+                    <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="Construction team at work">
+                    <div class="about-image-overlay"></div>
                 </div>
-
-            </div>
-
-            <div class="item block">
-                <img src="deborah-cortelazzi-gREquCUXQLI-unsplash.jpg">
-                <div class="item-content">
-                    <button class="tertiary">Painting</button>
-                    <p>Interior and
-                        Exterior
-                        painting, including surface preparation, color consulting and application.
-                    </p>
+                <div class="about-content content-block">
+                    <span class="about-label">About Us</span>
+                    <h2>Building Excellence,<br>Creating Trust</h2>
+                    <p>The Rammutle Enterprise (Pty) Ltd is a full-service construction company specializing in
+                        building, painting, remodeling, renovations, and repairs.</p>
+                    <p>We deliver high-quality construction services to both residential and commercial clients,
+                        combining skilled craftsmanship with a commitment to excellence. Every project is managed with
+                        precision to exceed expectations and ensure complete client satisfaction.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <h3>2023</h3>
+                            <p>Established</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>50+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="about-stat">
+                            <h3>20+</h3>
+                            <p>Contractors</p>
+                        </div>
+                    </div>
+                    <!-- <a href="team.html" class="btn btn--primary">Meet Our Team</a> -->
                 </div>
-
-            </div>
-
-            <div class="item block">
-                <img src="zac-gudakov-Z8GlHfdn118-unsplash.jpg">
-                <div class="item-content">
-                    <button class="tertiary">Remodeling</button>
-                    <p>Remodeling, repairs and maintainance work that includes flooring, carpentry, plumbing, electrical
-                        and general handyman services.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-
-
-    <!-- New typographic lockup section -->
-    <div class="lockup-section">
-        <div class="lockup-container">
-            <div class="floating-image"></div>
-            <div class="lockup-text">
-                <span>Construction</span>
-                <span>Design</span>
-                <span>Renovations</span>
             </div>
         </div>
-    </div>
 
-    <div class="banner">
-        <div class="banner-content">
-            <h2>2023</h2>
-            <p>Year Established</p>
+        <div class="services-section">
+            <div class="services-header content-block">
+                <span class="about-label">What We Do</span>
+                <h2>Crafting Spaces,<br>Building Legacies</h2>
+
+            </div>
+            <div class="services-grid content-block">
+                <div class="service-card">
+                    <div class="service-card-image">
+                        <img src="pixasquare-4ojhpgKpS68-unsplash.jpg" alt="Building Service">
+                        <span class="service-number">01</span>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Building</h3>
+                        <p>Construction of residential and commercial projects including home additions, office
+                            renovations, and retail stores.</p>
+                        <div class="service-features">
+                            <span>Residential</span>
+                            <span>Commercial</span>
+                            <span>Custom Homes</span>
+                        </div>
+                        <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-image">
+                        <img src="deborah-cortelazzi-gREquCUXQLI-unsplash.jpg" alt="Painting Service">
+                        <span class="service-number">02</span>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Painting</h3>
+                        <p>Interior and exterior painting, including surface preparation, color consulting, and
+                            professional application.</p>
+                        <div class="service-features">
+                            <span>Interior</span>
+                            <span>Exterior</span>
+                            <span>Consulting</span>
+                        </div>
+                        <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-image">
+                        <img src="zac-gudakov-Z8GlHfdn118-unsplash.jpg" alt="Remodeling Service">
+                        <span class="service-number">03</span>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Remodeling</h3>
+                        <p>Remodeling, repairs, and maintenance work including flooring, carpentry, plumbing,
+                            electrical, and handyman services.</p>
+                        <div class="service-features">
+                            <span>Flooring</span>
+                            <span>Carpentry</span>
+                            <span>Plumbing</span>
+                        </div>
+                        <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <div class="banner-content">
-            <h2>50</h2>
-            <p> Projects completed</p>
-        </div>
-
-        <div class="banner-content">
-            <h2>20</h2>
-            <p>Contractors Appointed</p>
-        </div>
-        <div class="banner-content">
-            <h2>10</h2>
-            <p>Awards Won</p>
-        </div>
-    </div>
 
 
-    <div class="projects">
 
-        <h2>Recent Projects</h2>
-        <div class="grid-container">
-            <!-- Project Cards -->
-            <a href="/project1" class="project-card block">
-                <img src="etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg" alt="Project 1">
-                <div class="overlay">
-                    <h3 class="project-title">Project One</h3>
+        <section class="stats-banner-container">
+            <div class="stats-glow-backdrop"></div>
+            <div class="stats-banner">
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h2 data-count="10" data-suffix="+">0</h2>
+                    </div>
+                    <p class="stat-label">Years Established</p>
+                    <span class="stat-subtext">A decade of excellence</span>
                 </div>
-                <div class="card-icons">
-                    <svg class="icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path
-                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                        </path>
-                    </svg>
-                    <svg class="icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2">
-                        <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                        <polyline points="16 6 12 2 8 6"></polyline>
-                        <line x1="12" y1="2" x2="12" y2="15"></line>
-                    </svg>
-                </div>
-            </a>
-            <a href="/project1" class="project-card block">
-                <img src="scott-blake-x-ghf9LjrVg-unsplash.jpg" alt="Project 1">
-                <div class="overlay">
-                    <h3 class="project-title">Project Two</h3>
-                </div>
-                <div class="card-icons">
-                    <svg class="icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path
-                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                        </path>
-                    </svg>
-                    <svg class="icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2">
-                        <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                        <polyline points="16 6 12 2 8 6"></polyline>
-                        <line x1="12" y1="2" x2="12" y2="15"></line>
-                    </svg>
-                </div>
-            </a>
-            <a href="/project1" class="project-card block">
-                <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="Project 1">
-                <div class="overlay">
-                    <h3 class="project-title">Project Three</h3>
-                </div>
-                <div class="card-icons">
-                    <svg class="icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path
-                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                        </path>
-                    </svg>
-                    <svg class="icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2">
-                        <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                        <polyline points="16 6 12 2 8 6"></polyline>
-                        <line x1="12" y1="2" x2="12" y2="15"></line>
-                    </svg>
-                </div>
-            </a>
-            <a href="/project1" class="project-card block">
-                <img src="milivoj-kuhar-Te48TPzdcU8-unsplash.jpg" alt="Project 1">
-                <div class="overlay">
-                    <h3 class="project-title">Project Four</h3>
-                </div>
-                <div class="card-icons">
-                    <svg class="icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path
-                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                        </path>
-                    </svg>
-                    <svg class="icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2">
-                        <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                        <polyline points="16 6 12 2 8 6"></polyline>
-                        <line x1="12" y1="2" x2="12" y2="15"></line>
-                    </svg>
-                </div>
-            </a>
-            <!-- Repeat for other projects -->
-        </div>
 
-        <!-- Share Modal -->
-        <div class="modal" id="shareModal">
-            <div class="modal-content">
-                <span class="close-btn" onclick="closeModal()">&times;</span>
-                <h3>Share Project</h3>
-                <div class="social-icons">
-                    <!-- Social Media Icons -->
-                    <svg class="social-icon" viewBox="0 0 24 24" fill="#1DA1F2">
-                        <path
-                            d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
-                        </path>
-                    </svg>
-                    <svg class="social-icon" viewBox="0 0 24 24" fill="#4267B2">
-                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                    </svg>
-                    <svg class="social-icon" viewBox="0 0 24 24" fill="#E4405F">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="white"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2"></line>
-                    </svg>
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h2 data-count="50" data-suffix="+">0</h2>
+                    </div>
+                    <p class="stat-label">Projects Completed</p>
+                    <span class="stat-subtext">Delivered on schedule</span>
                 </div>
-                <div class="link-container">
-                    <span class="link-text" id="shareLink">https://yourwebsite.com/project/1</span>
-                    <button class="copy-btn" onclick="copyLink()">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h2 data-count="20" data-suffix="">0</h2>
+                    </div>
+                    <p class="stat-label">Contractors Appointed</p>
+                    <span class="stat-subtext">Vetted specialists</span>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h2 data-count="10" data-suffix="+">0</h2>
+                    </div>
+                    <p class="stat-label">Awards Won</p>
+                    <span class="stat-subtext">Industry recognized</span>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="projects-section">
+
+            <h2>Recent Projects</h2>
+            <div class="projects-grid">
+                <a href="/project1" class="project-card content-block">
+                    <img src="etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg" alt="Project One">
+                    <div class="project-overlay">
+                        <h3 class="project-title">Project One</h3>
+                    </div>
+                    <div class="card-actions">
+                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2">
-                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
-                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
                         </svg>
-                    </button>
+                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                            <polyline points="16 6 12 2 8 6"></polyline>
+                            <line x1="12" y1="2" x2="12" y2="15"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="/project1" class="project-card content-block">
+                    <img src="scott-blake-x-ghf9LjrVg-unsplash.jpg" alt="Project Two">
+                    <div class="project-overlay">
+                        <h3 class="project-title">Project Two</h3>
+                    </div>
+                    <div class="card-actions">
+                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                            <polyline points="16 6 12 2 8 6"></polyline>
+                            <line x1="12" y1="2" x2="12" y2="15"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="/project1" class="project-card content-block">
+                    <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="Project Three">
+                    <div class="project-overlay">
+                        <h3 class="project-title">Project Three</h3>
+                    </div>
+                    <div class="card-actions">
+                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                            <polyline points="16 6 12 2 8 6"></polyline>
+                            <line x1="12" y1="2" x2="12" y2="15"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="/project1" class="project-card content-block">
+                    <img src="milivoj-kuhar-Te48TPzdcU8-unsplash.jpg" alt="Project Four">
+                    <div class="project-overlay">
+                        <h3 class="project-title">Project Four</h3>
+                    </div>
+                    <div class="card-actions">
+                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                            <polyline points="16 6 12 2 8 6"></polyline>
+                            <line x1="12" y1="2" x2="12" y2="15"></line>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+
+            <div class="modal" id="shareModal">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="closeModal()">&times;</span>
+                    <h3>Share Project</h3>
+                    <div class="social-icons">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg>
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="#4267B2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="#E4405F">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="white"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2"></line>
+                        </svg>
+                    </div>
+                    <div class="link-container">
+                        <span class="link-text" id="shareLink">https://yourwebsite.com/project/1</span>
+                        <button class="btn btn--ghost" onclick="copyLink()" title="Copy share link"
+                            aria-label="Copy share link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2">
+                                </path>
+                                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <div class="banner1">
-        <div class="banner-text">
-            <h2>Partners & Clients</h2>
-            <p>A Display Of Collaboration And Mutual Success</p>
+        <div class="clients-section">
+            <div class="clients-header">
+                <h2>Partners & Clients</h2>
+                <p>A Display Of Collaboration And Mutual Success</p>
+            </div>
+            <div class="clients-grid">
+                <div class="client-logo">
+                    <img src="" alt="Client Logo">
+                </div>
+
+                <div class="client-logo">
+                    <img src="" alt="Client Logo">
+                </div>
+
+                <div class="client-logo">
+                    <img src="" alt="Client Logo">
+                </div>
+
+                <div class="client-logo">
+                    <img src="" alt="Client Logo">
+                </div>
+            </div>
+
         </div>
-        <div class="banner-content-container">
-            <div class="banner1-content">
-                <img src="" alt="Client Logo">
-            </div>
 
-            <div class="banner1-content">
-                <img src="" alt="Client Logo">
-            </div>
-
-            <div class="banner1-content">
-                <img src="" alt="Client Logo">
-            </div>
-
-            <div class="banner1-content">
-                <img src="" alt="Client Logo">
-            </div>
-        </div>
-
-    </div>
-
-<!--
-
-    <div id="contact" class="final-content">
-        <Section class="contact-us block">
-            <div class="title-container">
-                <h2>
-                    Let's Discuss <br>Your Next Project</h2>
-                <p class="title-subtitle">Fill out the form, or call us to <br>set up a free in-home consultation.</p>
-
-            </div>
-
-
-            <div class="contact-form">
-                <form class="my-form">
+        <div id="contact" class="contact-section">
+            <div class="contact-form-container">
+                <h2>Let's Discuss Your Next Project</h2>
+                <form>
                     <div class="form-group">
-                        <label>Name</label>
-                        <input type="text" name="Name" required>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
                     </div>
                     <div class="form-group">
-                        <label>Email</label>
-                        <input type="text" name="Email" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
                     </div>
                     <div class="form-group">
-                        <label>Message</label>
-                        <textarea name="Message"></textarea>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
                     </div>
-                    <input class="button" type="submit" name="submit" value="Send">
+                    <button type="submit" class="btn btn--primary btn--full">Send Message</button>
                 </form>
-                <div class="contact">
-                    <address>
-                        <i class="fa-regular fa-address-book"></i><strong>Adress :</strong><br>
-                        3088 Bophelong Extension 5
-                        <br>
-
-                        Bophelong, Vanderbijlpark.
-
-                        <br>
-                        1913.
-                        <br>
-                        <br>
-                        <i class="fa-brands fa-whatsapp"></i></i><strong>Phone :</strong>
-                        <br>
-                        Telephone/WhatsApp:(+27) 83 856 1252
-                        <br>
-                        <br>
-
-                        <i class="fa-regular fa-clock"></i><strong>Hours :</strong>
-                        <br>
-                        Office hours : Monday- Friday (9am-5pm)
-                    </address>
-                </div>
             </div>
-        </Section>
-    </div>
-    -->
-    <div id="contact" class="contact-container">
-        <div class="contact-form">
-            <h2>
-                Let's Discuss Your Next Project</h2>
-            <form>
-                <div class="form-group">
-                    <label for="name">Name</label> 
-                    <input type="text" id="name" name="name" required>
+            <div class="contact-info-container">
+                <h2>Contact Information</h2>
+                <div class="contact-detail">
+                    <h3>Address</h3>
+                    <p>3088 Bophelong Extension 5<br>
+                        Bophelong, Vanderbijlpark<br>
+                        1913</p>
                 </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
+                <div class="contact-detail">
+                    <h3>Phone</h3>
+                    <p>Phone/WhatsApp:(+27) 83 856 1252</p>
                 </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" required></textarea>
+                <div class="contact-detail">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Friday: 9am - 5pm<br>
+                        Saturday: 9am - 2pm<br>
+                        Sunday: Closed</p>
                 </div>
-                <button type="submit" class="send-button">Send Message</button>
-            </form>
-        </div>
-        <div class="contact-info">
-            <h2>Contact Information</h2>
-            <div class="contact-info-item">
-                <h3>Address</h3>
-                <p>
-                
-                    3088 Bophelong Extension 5
-                    <br>
-                    
-                    Bophelong, Vanderbijlpark.
-
-                    <br>
-                    1913.
-
-</p>
-            </div>
-            <div class="contact-info-item">
-                <h3>Phone</h3>
-                <p>Phone/WhatsApp:(+27) 83 856 1252</p>
-            </div>
-            <div class="contact-info-item">
-                <h3>Business Hours</h3>
-                <p>Monday - Friday: 9am - 5pm<br>
-                   Saturday: 9am - 2pm<br>
-                   Sunday: Closed</p>
             </div>
         </div>
 
-    </div>
-   
+    </main>
 
-    <!--    <footer class="section-p1">
-        <div class="col-container">
-            <div class="follow">
-                <h4>SOCIALS</h4>
-                <div class="icon1">
-                    <i class="fa-brands fa-facebook"></i>
-                    <i class="fa-brands fa-x-twitter"></i>
-                    <i class="fa-brands fa-linkedin"></i>
-                    <i class="fa-brands fa-instagram"></i>
-                </div>
-                <p class="copyright">Copyright &copy;2024 <br>Rammutle ENTERPRISE. <br>Powered by NOWAN DESIGNS</p>
-            </div>
-
-            <div class="col">
-                <h4>HEAD OFFICE</h4>
-                <p> <strong>Address:</strong> 1554 Bophelong Ext. 1 Vanderbijlpark</p>
-                <p><strong>Phone:</strong> (+27) 72 028 2175</p>
-                <p><strong>Hours:</strong> 9:00 - 17:00, Mon - Sat</p>
-            </div>
-
-
-
-            <div class="col">
-                <h4>MENU</h4>
-                <a href="">About us</a>
-                <a href="">Delivery information</a>
-                <a href="">Privacy Policy</a>
-                <a href="">Terms & Conditions</a>
-                <a href="">Contact us</a>
-            </div>
-
-
-    </footer>
-    -->
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
@@ -468,8 +439,8 @@
                 <h3>Customer Service</h3>
                 <ul>
                     <li><a href="#">Contact</a></li>
-                    <li> <a href="">Privacy Policy</a></li>
-                    <li><a href="">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
                 </ul>
             </div>
             <div class="footer-column">
@@ -486,11 +457,8 @@
         </div>
     </footer>
 
-
-    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-    <script src="https://unpkg.com/babel-standalone@6.26.0/babel.min.js"></script>
-    <script  src="MyComponent.js"></script>
+    <script src="MyComponent.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

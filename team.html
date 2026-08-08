@@ -1,36 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the team at The Rammutle Enterprise - skilled professionals driving success in construction, design, and project management.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
     integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-
     <link rel="stylesheet" href="style.css">
     <title>Rammutle ENTERPRISE: Team</title>
 </head>
-
 <body>
-    <nav>
-        <div class="logo "><a href="index.html">
-            <img src="Rammutle REDO.png"></a>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <div class="logo">
+            <a href="index.html" aria-label="Rammutle Enterprise Home">
+                <img src="Rammutle REDO.png" alt="Rammutle Enterprise Logo">
+            </a>
         </div>
         
-        <div class="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+        <div class="nav-wrapper">
+            <div class="menu-toggle" aria-label="Toggle navigation menu" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="team.html">Our Team</a></li>
-            <li><a href="#contact">Contact Us</a></li>
-            <li><button class="call-now-btn">Call Now</button></li>
-        </ul>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="tel:+27838561252" class="btn btn--secondary">Call Now</a></li>
+            </ul>
+        </div>
     </nav>
+
+    <main id="main-content">
     
 
     <div class="about">
@@ -51,7 +57,6 @@
                 smooth operations and exceptional service delivery.
             </p>
         </div>
-            <div class="hero-image1"></div>
     </div>
 
     <div class="values">
@@ -120,6 +125,8 @@
     </div>
 
 
+    </main>
+
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
@@ -152,6 +159,7 @@
         </div>
     </footer>
     <script src="MyComponent.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

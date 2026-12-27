@@ -5,14 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="The Rammutle Enterprise - Full-service construction company for building, painting, remodeling, renovations and repairs. High-quality construction services for residential and commercial clients.">
+        content="The Rammutle Enterprise - Full-service construction company for building, painting, remodeling, renovations and repairs in Vanderbijlpark and Gauteng. Request a free quote today.">
+    <meta property="og:title" content="Rammutle Enterprise | Building, Painting &amp; Remodeling">
+    <meta property="og:description"
+        content="Quality residential and commercial construction, painting, remodeling, and repairs in Vanderbijlpark and greater Gauteng.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0a0f'/%3E%3Ctext x='50%25' y='55%25' font-family='Arial,sans-serif' font-size='38' font-weight='700' fill='%23c9a96e' text-anchor='middle' dominant-baseline='middle'%3ER%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
         integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css" />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <title>Rammutle ENTERPRISE: Home</title>
+    <link rel="stylesheet" href="style.css?v=2" />
+    <title>Rammutle Enterprise | Construction, Painting &amp; Remodeling</title>
 </head>
 
 <body>
@@ -26,100 +30,132 @@
         </div>
 
         <div class="nav-wrapper">
-            <div class="menu-toggle" aria-label="Toggle navigation menu" role="button" tabindex="0">
+            <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-menu">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
 
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
+            <ul class="nav-menu" id="primary-menu">
+                <li><a href="index.html" class="is-active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="team.html">Our Team</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-                <li><a href="tel:+27838561252" class="btn btn--secondary">Call Now</a></li>
+                <li class="nav-cta-group">
+                    <a href="tel:+27838561252" class="btn btn--secondary btn--sm">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Now
+                    </a>
+                    <a href="#contact" class="btn btn--primary btn--sm">Get a Quote</a>
+                </li>
             </ul>
         </div>
     </nav>
 
     <main id="main-content">
+        <section class="hero-split" aria-label="Introduction">
+            <div class="hero-grid">
+                <div class="hero-editorial">
+                    <div class="hero-copy">
+                        <p class="hero-kicker">Vanderbijlpark &middot; Vaal Triangle &middot; Gauteng</p>
+                        <h1 class="hero-headline">Building, Painting &amp; Remodeling <span>Done Right.</span></h1>
+                        <p class="hero-description">Full-service residential and commercial construction backed by itemized quotes, dependable scheduling, and skilled local crews.</p>
 
+                        <div class="hero-cta-row">
+                            <a href="#contact" class="btn btn--primary btn--lg">Request a Free Quote</a>
+                            <a href="tel:+27838561252" class="hero-text-link">
+                                Call (+27) 83 856 1252 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
 
-        <div class="hero-container">
-            <div class="hero-slideshow" aria-label="Hero background slideshow">
-                <div class="hero-slide active" style="background-image: url('marwan-lBBCsDaRTAA-unsplash.jpg')"
-                    data-subtitle="Changing the face of construction. Breaking barriers and building dreams."
-                    data-testimonial='{"quote":"With a team of highly skilled personnel, they deliver timeously, striving for client satisfaction, every time.","author":"David W.","stars":5}'
-                    aria-hidden="true"></div>
-                <div class="hero-slide" style="background-image: url('brian-babb-XbwHrt87mQ0-unsplash.jpg')"
-                    data-subtitle="Expert building, painting, and remodeling for residential and commercial projects."
-                    data-testimonial='{"quote":"Professional service from start to finish. The team exceeded our expectations on every level.","author":"Sarah M.","stars":5}'
-                    aria-hidden="true"></div>
-                <div class="hero-slide"
-                    style="background-image: url('etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg')"
-                    data-subtitle="Licensed, insured, and committed to delivering exceptional craftsmanship."
-                    data-testimonial='{"quote":"High-quality work and transparent communication throughout our renovation project.","author":"James K.","stars":5}'
-                    aria-hidden="true"></div>
-                <div class="hero-slide" style="background-image: url('scott-blake-x-ghf9LjrVg-unsplash.jpg')"
-                    data-subtitle="Transforming spaces with precision, creativity, and reliable project management."
-                    data-testimonial='{"quote":"They turned our vision into reality on time and within budget. Highly recommended.","author":"Linda P.","stars":5}'
-                    aria-hidden="true"></div>
-            </div>
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="hero-title-line">Rammutle</span>
-                    <span class="hero-title-line"><span>ENTERPRISE</span></span>
-                </h1>
-                <p class="hero-subtitle">Changing the face of construction. Breaking barriers and building dreams.</p>
-            </div>
-            <div class="hero-testimonial-badge" aria-live="polite">
-    <svg class="testimonial-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
-    </svg>
-    
-    <div class="testimonial-badge-content">
-        <p class="testimonial-badge-quote">"With a team of highly skilled personnel, they deliver timeously, striving for client satisfaction, every time."</p>
-        
-        <div class="testimonial-badge-meta">
-            <!-- REMOVED: <span class="stars">...</span> from inside this author tag -->
-            <span class="testimonial-badge-author">David W.</span>
+                    <div class="hero-review" aria-live="polite">
+                        <div class="hero-review-header">
+                            <div class="hero-review-stars-wrap">
+                                <div class="hero-review-stars" aria-label="5 out of 5 stars">
+                                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                </div>
+                                <span class="hero-review-meta">David W. &middot; Client review</span>
+                            </div>
 
-            <div class="testimonial-badge-stars" aria-label="5 out of 5 stars">
-                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            </div>
-        </div>
-    </div>
-</div>
-            <div class="hero-indicators" aria-label="Slide indicators">
-                <button class="hero-indicator active" aria-label="Slide 1" data-index="0"></button>
-                <button class="hero-indicator" aria-label="Slide 2" data-index="1"></button>
-                <button class="hero-indicator" aria-label="Slide 3" data-index="2"></button>
-                <button class="hero-indicator" aria-label="Slide 4" data-index="3"></button>
-            </div>
-        </div>
+                            <div class="hero-review-controls">
+                                <span class="hero-review-count">01 / 04</span>
+                                <button type="button" class="hero-review-btn" id="heroPrevBtn" aria-label="Previous showcase slide">
+                                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="hero-review-btn" id="heroNextBtn" aria-label="Next showcase slide">
+                                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
 
-
-        <div class="about-section">
-            <div class="about-container">
-                <div class="about-image content-block">
-                    <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="Construction team at work">
-                    <div class="about-image-overlay"></div>
+                        <p class="hero-review-quote">&ldquo;With a team of highly skilled personnel, they deliver timeously, striving for client satisfaction, every time.&rdquo;</p>
+                    </div>
                 </div>
-                <div class="about-content content-block">
-                    <span class="about-label">About Us</span>
+
+                <div class="hero-showcase" aria-label="Featured capabilities slideshow">
+                    <figure class="hero-slide active"
+                        data-caption="Residential Construction"
+                        data-quote="With a team of highly skilled personnel, they deliver timeously, striving for client satisfaction, every time."
+                        data-author="David W."
+                        data-stars="5">
+                        <img src="marwan-lBBCsDaRTAA-unsplash.jpg" alt="Contemporary architectural residential construction" referrerpolicy="no-referrer">
+                    </figure>
+                    <figure class="hero-slide"
+                        data-caption="Commercial &amp; Office Spaces"
+                        data-quote="Professional service from start to finish. The team exceeded our expectations on every level."
+                        data-author="Sarah M."
+                        data-stars="5">
+                        <img src="brian-babb-XbwHrt87mQ0-unsplash.jpg" alt="Commercial building architecture and exterior finish" referrerpolicy="no-referrer" loading="lazy">
+                    </figure>
+                    <figure class="hero-slide"
+                        data-caption="Structural &amp; Site Works"
+                        data-quote="High-quality work and transparent communication throughout our renovation project."
+                        data-author="James K."
+                        data-stars="5">
+                        <img src="etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg" alt="Completed residential build exterior" referrerpolicy="no-referrer" loading="lazy">
+                    </figure>
+                    <figure class="hero-slide"
+                        data-caption="Interior Remodeling &amp; Painting"
+                        data-quote="They turned our vision into reality on time and within budget. Highly recommended."
+                        data-author="Linda P."
+                        data-stars="5">
+                        <img src="scott-blake-x-ghf9LjrVg-unsplash.jpg" alt="Detailed structural construction and remodeling" referrerpolicy="no-referrer" loading="lazy">
+                    </figure>
+
+                    <div class="hero-showcase-bar">
+                        <span class="hero-showcase-caption" id="heroSlideCaption">Residential Construction</span>
+                        <div class="hero-indicators" aria-label="Slide indicators">
+                            <button type="button" class="hero-indicator active" aria-label="Show slide 1" data-index="0"></button>
+                            <button type="button" class="hero-indicator" aria-label="Show slide 2" data-index="1"></button>
+                            <button type="button" class="hero-indicator" aria-label="Show slide 3" data-index="2"></button>
+                            <button type="button" class="hero-indicator" aria-label="Show slide 4" data-index="3"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="Construction team reviewing plans on site" loading="lazy">
+                </div>
+                <div class="about-content-home">
+                    <span class="section-label">About Us</span>
                     <h2>Building Excellence,<br>Creating Trust</h2>
                     <p>The Rammutle Enterprise (Pty) Ltd is a full-service construction company specializing in
                         building, painting, remodeling, renovations, and repairs.</p>
-                    <p>We deliver high-quality construction services to both residential and commercial clients,
-                        combining skilled craftsmanship with a commitment to excellence. Every project is managed with
-                        precision to exceed expectations and ensure complete client satisfaction.</p>
+                    <p>We serve both residential and commercial clients across Vanderbijlpark, the Vaal Triangle, and
+                        greater Gauteng — pairing hands-on project management with skilled craftsmanship so your build
+                        stays on schedule and on budget.</p>
                     <div class="about-stats">
                         <div class="about-stat">
                             <h3>2023</h3>
-                            <p>Established</p>
+                            <p>Founded</p>
                         </div>
                         <div class="about-stat">
                             <h3>50+</h3>
@@ -130,335 +166,479 @@
                             <p>Contractors</p>
                         </div>
                     </div>
-                    <!-- <a href="team.html" class="btn btn--primary">Meet Our Team</a> -->
+                    <div class="about-cta-row">
+                        <a href="#contact" class="btn btn--primary">Request a Quote</a>
+                        <a href="team.html" class="btn btn--outline-dark">Meet Our Team</a>
+                    </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="services-section">
-            <div class="services-header content-block">
-                <span class="about-label">What We Do</span>
-                <h2>Crafting Spaces,<br>Building Legacies</h2>
-
+        <section id="services" class="services-section">
+            <div class="services-header">
+                <span class="section-label">What We Do</span>
+                <h2>Crafting Spaces, Building Legacies</h2>
+                <p>From ground-up construction to crisp interior finishes, every job is managed with clear quotes, dependable timelines, and quality workmanship.</p>
             </div>
-            <div class="services-grid content-block">
-                <div class="service-card">
+            <div class="services-grid">
+                <article class="service-card">
                     <div class="service-card-image">
-                        <img src="pixasquare-4ojhpgKpS68-unsplash.jpg" alt="Building Service">
+                        <img src="pixasquare-4ojhpgKpS68-unsplash.jpg" alt="Residential and commercial building construction" loading="lazy">
                         <span class="service-number">01</span>
                     </div>
                     <div class="service-card-content">
                         <h3>Building</h3>
                         <p>Construction of residential and commercial projects including home additions, office
-                            renovations, and retail stores.</p>
+                            renovations, boundary walls, and retail spaces.</p>
                         <div class="service-features">
                             <span>Residential</span>
                             <span>Commercial</span>
-                            <span>Custom Homes</span>
+                            <span>Extensions</span>
                         </div>
-                        <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+                        <a href="#contact" class="btn btn--primary btn--sm" data-select-service="Building">Request Quote</a>
                     </div>
-                </div>
-                <div class="service-card">
+                </article>
+                <article class="service-card">
                     <div class="service-card-image">
-                        <img src="deborah-cortelazzi-gREquCUXQLI-unsplash.jpg" alt="Painting Service">
+                        <img src="deborah-cortelazzi-gREquCUXQLI-unsplash.jpg" alt="Interior and exterior painting finishes" loading="lazy">
                         <span class="service-number">02</span>
                     </div>
                     <div class="service-card-content">
                         <h3>Painting</h3>
-                        <p>Interior and exterior painting, including surface preparation, color consulting, and
-                            professional application.</p>
+                        <p>Interior and exterior painting, including surface preparation, damp treatment, color
+                            consulting, and durable weather-resistant coatings.</p>
                         <div class="service-features">
                             <span>Interior</span>
                             <span>Exterior</span>
-                            <span>Consulting</span>
+                            <span>Color Consulting</span>
                         </div>
-                        <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+                        <a href="#contact" class="btn btn--primary btn--sm" data-select-service="Painting">Request Quote</a>
                     </div>
-                </div>
-                <div class="service-card">
+                </article>
+                <article class="service-card">
                     <div class="service-card-image">
-                        <img src="zac-gudakov-Z8GlHfdn118-unsplash.jpg" alt="Remodeling Service">
+                        <img src="zac-gudakov-Z8GlHfdn118-unsplash.jpg" alt="Home remodeling, tiling, and carpentry" loading="lazy">
                         <span class="service-number">03</span>
                     </div>
                     <div class="service-card-content">
-                        <h3>Remodeling</h3>
-                        <p>Remodeling, repairs, and maintenance work including flooring, carpentry, plumbing,
-                            electrical, and handyman services.</p>
+                        <h3>Remodeling &amp; Repairs</h3>
+                        <p>Full remodeling, repairs, and maintenance covering flooring, carpentry, plumbing,
+                            electrical work, and general handyman services.</p>
                         <div class="service-features">
                             <span>Flooring</span>
                             <span>Carpentry</span>
                             <span>Plumbing</span>
                         </div>
-                        <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+                        <a href="#contact" class="btn btn--primary btn--sm" data-select-service="Remodeling &amp; Repairs">Request Quote</a>
                     </div>
-                </div>
+                </article>
             </div>
-        </div>
+        </section>
 
-
-
-
-        <section class="stats-banner-container">
-            <div class="stats-glow-backdrop"></div>
+        <section class="stats-banner-container" aria-label="Company highlights">
             <div class="stats-banner">
                 <div class="stat-item">
-                    <div class="stat-number-wrapper">
-                        <h2 data-count="10" data-suffix="+">0</h2>
-                    </div>
-                    <p class="stat-label">Years Established</p>
-                    <span class="stat-subtext">A decade of excellence</span>
+                    <h2 data-count="10" data-suffix="+">0</h2>
+                    <p class="stat-label">Years Combined Experience</p>
+                    <span class="stat-subtext">Seasoned leadership &amp; trades</span>
                 </div>
-
                 <div class="stat-item">
-                    <div class="stat-number-wrapper">
-                        <h2 data-count="50" data-suffix="+">0</h2>
-                    </div>
+                    <h2 data-count="50" data-suffix="+">0</h2>
                     <p class="stat-label">Projects Completed</p>
                     <span class="stat-subtext">Delivered on schedule</span>
                 </div>
-
                 <div class="stat-item">
-                    <div class="stat-number-wrapper">
-                        <h2 data-count="20" data-suffix="">0</h2>
-                    </div>
+                    <h2 data-count="20" data-suffix="+">0</h2>
                     <p class="stat-label">Contractors Appointed</p>
                     <span class="stat-subtext">Vetted specialists</span>
                 </div>
-
                 <div class="stat-item">
-                    <div class="stat-number-wrapper">
-                        <h2 data-count="10" data-suffix="+">0</h2>
-                    </div>
-                    <p class="stat-label">Awards Won</p>
-                    <span class="stat-subtext">Industry recognized</span>
+                    <h2 data-count="100" data-suffix="%">0</h2>
+                    <p class="stat-label">Quality Commitment</p>
+                    <span class="stat-subtext">Transparent workmanship</span>
                 </div>
             </div>
         </section>
 
-
-        <div class="projects-section">
-
-            <h2>Recent Projects</h2>
-            <div class="projects-grid">
-                <a href="/project1" class="project-card content-block">
-                    <img src="etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg" alt="Project One">
-                    <div class="project-overlay">
-                        <h3 class="project-title">Project One</h3>
-                    </div>
-                    <div class="card-actions">
-                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                            <polyline points="16 6 12 2 8 6"></polyline>
-                            <line x1="12" y1="2" x2="12" y2="15"></line>
-                        </svg>
-                    </div>
-                </a>
-                <a href="/project1" class="project-card content-block">
-                    <img src="scott-blake-x-ghf9LjrVg-unsplash.jpg" alt="Project Two">
-                    <div class="project-overlay">
-                        <h3 class="project-title">Project Two</h3>
-                    </div>
-                    <div class="card-actions">
-                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                            <polyline points="16 6 12 2 8 6"></polyline>
-                            <line x1="12" y1="2" x2="12" y2="15"></line>
-                        </svg>
-                    </div>
-                </a>
-                <a href="/project1" class="project-card content-block">
-                    <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="Project Three">
-                    <div class="project-overlay">
-                        <h3 class="project-title">Project Three</h3>
-                    </div>
-                    <div class="card-actions">
-                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                            <polyline points="16 6 12 2 8 6"></polyline>
-                            <line x1="12" y1="2" x2="12" y2="15"></line>
-                        </svg>
-                    </div>
-                </a>
-                <a href="/project1" class="project-card content-block">
-                    <img src="milivoj-kuhar-Te48TPzdcU8-unsplash.jpg" alt="Project Four">
-                    <div class="project-overlay">
-                        <h3 class="project-title">Project Four</h3>
-                    </div>
-                    <div class="card-actions">
-                        <svg class="action-icon heart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                        <svg class="action-icon share-icon" onclick="openModal(1)" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                            <polyline points="16 6 12 2 8 6"></polyline>
-                            <line x1="12" y1="2" x2="12" y2="15"></line>
-                        </svg>
-                    </div>
-                </a>
+        <section class="process-section" aria-label="How we work">
+            <div class="process-header">
+                <span class="section-label">How It Works</span>
+                <h2>Simple, Transparent Process</h2>
+                <p>No guesswork or hidden surprises. Here is how we take your project from first call to finished handover.</p>
             </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <span class="process-step-num">01</span>
+                    <h3>Consultation</h3>
+                    <p>Call, WhatsApp, or submit your details below. We arrange a convenient site walk-through to understand your goals.</p>
+                </div>
+                <div class="process-step">
+                    <span class="process-step-num">02</span>
+                    <h3>Itemized Quote</h3>
+                    <p>You receive a clear, itemized quotation covering materials, labor, and realistic completion milestones.</p>
+                </div>
+                <div class="process-step">
+                    <span class="process-step-num">03</span>
+                    <h3>Skilled Build</h3>
+                    <p>Our vetted team executes cleanly and safely with regular progress updates so you always know where things stand.</p>
+                </div>
+                <div class="process-step">
+                    <span class="process-step-num">04</span>
+                    <h3>Final Handover</h3>
+                    <p>We walk through every detail with you on completion to verify the finish meets our standards before sign-off.</p>
+                </div>
+            </div>
+        </section>
 
-            <div class="modal" id="shareModal">
-                <div class="modal-content">
-                    <span class="close-btn" onclick="closeModal()">&times;</span>
-                    <h3>Share Project</h3>
-                    <div class="social-icons">
-                        <svg class="social-icon" viewBox="0 0 24 24" fill="#1DA1F2">
-                            <path
-                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
-                            </path>
-                        </svg>
-                        <svg class="social-icon" viewBox="0 0 24 24" fill="#4267B2">
-                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                        </svg>
-                        <svg class="social-icon" viewBox="0 0 24 24" fill="#E4405F">
-                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="white"></path>
-                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2"></line>
-                        </svg>
+        <section id="projects" class="projects-section">
+            <div class="projects-header">
+                <span class="section-label">Portfolio</span>
+                <h2>Featured Work &amp; Capabilities</h2>
+                <p>Select any project to view scope details or request a similar quote for your property.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" role="button" tabindex="0"
+                    data-project-id="1"
+                    data-title="Modern Residential Build &amp; Additions"
+                    data-category="Building"
+                    data-location="Residential"
+                    data-image="etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg"
+                    data-description="Ground-up structural building, room additions, roofing coordination, and exterior finishing tailored to modern family living and long-term durability."
+                    data-highlights="Brickwork &amp; structural framing|Roofing &amp; waterproofing|Plastering &amp; exterior finishes|Site supervision &amp; cleanup">
+                    <img src="etienne-beauregard-riverin-B0aCvAVSX8E-unsplash.jpg" alt="Modern residential construction project" loading="lazy">
+                    <div class="project-overlay">
+                        <span class="project-meta">Building &bull; Residential</span>
+                        <h3 class="project-title">Modern Residential Build &amp; Additions</h3>
+                        <span class="project-hint">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                     </div>
-                    <div class="link-container">
-                        <span class="link-text" id="shareLink">https://yourwebsite.com/project/1</span>
-                        <button class="btn btn--ghost" onclick="copyLink()" title="Copy share link"
-                            aria-label="Copy share link">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2">
-                                </path>
-                                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                    <div class="card-actions">
+                        <button type="button" class="action-btn heart-btn" aria-label="Save Modern Residential Build" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <button type="button" class="action-btn share-btn" data-share-id="1" data-share-title="Modern Residential Build &amp; Additions" aria-label="Share Modern Residential Build">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                                <polyline points="16 6 12 2 8 6"></polyline>
+                                <line x1="12" y1="2" x2="12" y2="15"></line>
                             </svg>
                         </button>
                     </div>
-                </div>
-            </div>
-        </div>
+                </article>
 
-        <div class="clients-section">
-            <div class="clients-header">
-                <h2>Partners & Clients</h2>
-                <p>A Display Of Collaboration And Mutual Success</p>
-            </div>
-            <div class="clients-grid">
-                <div class="client-logo">
-                    <img src="" alt="Client Logo">
-                </div>
-
-                <div class="client-logo">
-                    <img src="" alt="Client Logo">
-                </div>
-
-                <div class="client-logo">
-                    <img src="" alt="Client Logo">
-                </div>
-
-                <div class="client-logo">
-                    <img src="" alt="Client Logo">
-                </div>
-            </div>
-
-        </div>
-
-        <div id="contact" class="contact-section">
-            <div class="contact-form-container">
-                <h2>Let's Discuss Your Next Project</h2>
-                <form>
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
+                <article class="project-card" role="button" tabindex="0"
+                    data-project-id="2"
+                    data-title="Commercial Space Fit-Out &amp; Renovation"
+                    data-category="Renovations"
+                    data-location="Commercial"
+                    data-image="scott-blake-x-ghf9LjrVg-unsplash.jpg"
+                    data-description="Office and retail renovations designed for minimal downtime, clean finishes, functional layouts, and lasting heavy-traffic performance."
+                    data-highlights="Partitioning &amp; ceilings|Electrical &amp; lighting layout|Durable flooring installation|Scheduled phased handover">
+                    <img src="scott-blake-x-ghf9LjrVg-unsplash.jpg" alt="Commercial construction and renovation work" loading="lazy">
+                    <div class="project-overlay">
+                        <span class="project-meta">Renovations &bull; Commercial</span>
+                        <h3 class="project-title">Commercial Space Fit-Out &amp; Renovation</h3>
+                        <span class="project-hint">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                     </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
+                    <div class="card-actions">
+                        <button type="button" class="action-btn heart-btn" aria-label="Save Commercial Space Fit-Out" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <button type="button" class="action-btn share-btn" data-share-id="2" data-share-title="Commercial Space Fit-Out &amp; Renovation" aria-label="Share Commercial Space Fit-Out">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                                <polyline points="16 6 12 2 8 6"></polyline>
+                                <line x1="12" y1="2" x2="12" y2="15"></line>
+                            </svg>
+                        </button>
                     </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn--primary btn--full">Send Message</button>
-                </form>
-            </div>
-            <div class="contact-info-container">
-                <h2>Contact Information</h2>
-                <div class="contact-detail">
-                    <h3>Address</h3>
-                    <p>3088 Bophelong Extension 5<br>
-                        Bophelong, Vanderbijlpark<br>
-                        1913</p>
-                </div>
-                <div class="contact-detail">
-                    <h3>Phone</h3>
-                    <p>Phone/WhatsApp:(+27) 83 856 1252</p>
-                </div>
-                <div class="contact-detail">
-                    <h3>Business Hours</h3>
-                    <p>Monday - Friday: 9am - 5pm<br>
-                        Saturday: 9am - 2pm<br>
-                        Sunday: Closed</p>
-                </div>
-            </div>
-        </div>
+                </article>
 
+                <article class="project-card" role="button" tabindex="0"
+                    data-project-id="3"
+                    data-title="Precision Structural &amp; Site Works"
+                    data-category="Building"
+                    data-location="Residential &amp; Commercial"
+                    data-image="ivan-henao-04rZ7R1fKhY-unsplash.jpg"
+                    data-description="Dedicated on-site execution including foundations, retaining walls, paving, boundary walls, and general civil repairs handled by experienced crews."
+                    data-highlights="Foundations &amp; concrete slabs|Boundary &amp; retaining walls|Quality material sourcing|Dedicated safety oversight">
+                    <img src="ivan-henao-04rZ7R1fKhY-unsplash.jpg" alt="On-site structural construction team" loading="lazy">
+                    <div class="project-overlay">
+                        <span class="project-meta">Building &bull; Site Works</span>
+                        <h3 class="project-title">Precision Structural &amp; Site Works</h3>
+                        <span class="project-hint">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="action-btn heart-btn" aria-label="Save Precision Structural Works" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <button type="button" class="action-btn share-btn" data-share-id="3" data-share-title="Precision Structural &amp; Site Works" aria-label="Share Precision Structural Works">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                                <polyline points="16 6 12 2 8 6"></polyline>
+                                <line x1="12" y1="2" x2="12" y2="15"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="project-card" role="button" tabindex="0"
+                    data-project-id="4"
+                    data-title="Interior Remodeling, Tiling &amp; Finishes"
+                    data-category="Remodeling &amp; Repairs"
+                    data-location="Residential"
+                    data-image="milivoj-kuhar-Te48TPzdcU8-unsplash.jpg"
+                    data-description="Kitchen and bathroom upgrades, custom carpentry, tiling, plumbing fixtures, and interior repainting that modernize every room of your home."
+                    data-highlights="Kitchen &amp; bath upgrades|Tiling &amp; laminate flooring|Carpentry &amp; built-in units|Surface prep &amp; interior paint">
+                    <img src="milivoj-kuhar-Te48TPzdcU8-unsplash.jpg" alt="Interior remodeling and finishing carpentry" loading="lazy">
+                    <div class="project-overlay">
+                        <span class="project-meta">Remodeling &bull; Interiors</span>
+                        <h3 class="project-title">Interior Remodeling, Tiling &amp; Finishes</h3>
+                        <span class="project-hint">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="card-actions">
+                        <button type="button" class="action-btn heart-btn" aria-label="Save Interior Remodeling" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <button type="button" class="action-btn share-btn" data-share-id="4" data-share-title="Interior Remodeling, Tiling &amp; Finishes" aria-label="Share Interior Remodeling">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                                <polyline points="16 6 12 2 8 6"></polyline>
+                                <line x1="12" y1="2" x2="12" y2="15"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="trust-section" aria-label="Why choose Rammutle Enterprise">
+            <div class="trust-header">
+                <span class="section-label section-label--light">Why Choose Us</span>
+                <h2>Built on Reliability &amp; Craft</h2>
+                <p>Practical reasons homeowners and businesses trust Rammutle Enterprise with their properties.</p>
+            </div>
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <i class="fa-solid fa-file-invoice-dollar trust-card-icon" aria-hidden="true"></i>
+                    <h3>Clear, Itemized Quotes</h3>
+                    <p>Know your full scope, materials, and cost before work begins — no surprise add-ons mid-project.</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fa-solid fa-clock trust-card-icon" aria-hidden="true"></i>
+                    <h3>On-Time Delivery</h3>
+                    <p>Disciplined scheduling and hands-on supervision keep your project moving cleanly toward handover.</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fa-solid fa-helmet-safety trust-card-icon" aria-hidden="true"></i>
+                    <h3>Vetted Tradespeople</h3>
+                    <p>Experienced builders, painters, carpenters, plumbers, and electricians coordinated under one roof.</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fa-solid fa-shield-halved trust-card-icon" aria-hidden="true"></i>
+                    <h3>Tidy Sites &amp; Aftercare</h3>
+                    <p>We respect your property while working and walk through every finish with you at completion.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section-wrap">
+            <div class="contact-section">
+                <div class="contact-form-container">
+                    <h2>Request Your Free Quote</h2>
+                    <p class="contact-lead">Tell us about your project and we will get back to you within 1 business day.</p>
+
+                    <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+                    <form id="contactForm" novalidate>
+                        <div class="form-hp" aria-hidden="true">
+                            <label for="company_website">Company website</label>
+                            <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="e.g. Thabo Mokoena" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone / WhatsApp</label>
+                                <input type="tel" id="phone" name="phone" placeholder="e.g. 083 856 1252" autocomplete="tel">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Needed *</label>
+                                <select id="service" name="service" required>
+                                    <option value="Building">Building</option>
+                                    <option value="Painting">Painting</option>
+                                    <option value="Remodeling &amp; Repairs">Remodeling &amp; Repairs</option>
+                                    <option value="Renovations">Renovations</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="area">Suburb / Area</label>
+                            <input type="text" id="area" name="area" placeholder="e.g. Vanderbijlpark, Bophelong, Vereeniging">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" placeholder="Briefly describe what you need built, painted, or remodeled, plus your ideal timeline..." required></textarea>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="btn btn--primary btn--full">Send Quote Request</button>
+                        <p class="form-reassurance">No obligation &bull; Free initial assessment &bull; Typical reply within 1 business day</p>
+                    </form>
+                </div>
+
+                <aside class="contact-info-container" aria-label="Contact information">
+                    <h2>Contact Information</h2>
+                    <p class="contact-lead">Prefer to talk directly? Reach us by phone or WhatsApp during business hours.</p>
+
+                    <div class="contact-detail">
+                        <h3><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone &amp; WhatsApp</h3>
+                        <p>
+                            <a href="tel:+27838561252">(+27) 83 856 1252</a><br>
+                            <a href="https://wa.me/27838561252?text=Hi%20Rammutle%20Enterprise%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer">Start a WhatsApp chat &rarr;</a>
+                        </p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <h3><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Address &amp; Service Areas</h3>
+                        <p>3088 Bophelong Extension 5<br>
+                            Bophelong, Vanderbijlpark, 1913<br>
+                            Serving Vanderbijlpark, Vereeniging, Sasolburg &amp; greater Gauteng</p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <h3><i class="fa-solid fa-clock" aria-hidden="true"></i> Business Hours</h3>
+                        <p>Monday &ndash; Friday: 9:00 AM &ndash; 5:00 PM<br>
+                            Saturday: 9:00 AM &ndash; 2:00 PM<br>
+                            Sunday: Closed</p>
+                    </div>
+
+                    <div class="contact-quick-actions">
+                        <a href="https://wa.me/27838561252?text=Hi%20Rammutle%20Enterprise%2C%20I%20would%20like%20to%20discuss%20a%20construction%20project."
+                            class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+                        </a>
+                        <a href="tel:+27838561252" class="btn btn--outline-dark btn--full">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i> Call (+27) 83 856 1252
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </section>
     </main>
+
+    <!-- Project Detail Lightbox Modal -->
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+        <div class="modal-content modal-content--wide">
+            <button type="button" class="close-btn" id="closeProjectModal" aria-label="Close project details">&times;</button>
+            <img id="projectModalImage" class="project-modal-image" src="" alt="">
+            <div class="project-modal-body">
+                <div class="project-modal-meta">
+                    <span id="projectModalCategory"></span>
+                    <span id="projectModalLocation"></span>
+                </div>
+                <h3 id="projectModalTitle"></h3>
+                <p id="projectModalDescription"></p>
+                <ul id="projectModalHighlights" class="project-modal-highlights"></ul>
+                <div class="project-modal-actions">
+                    <button type="button" id="projectModalQuoteBtn" class="btn btn--primary">Request a Similar Quote</button>
+                    <a id="projectModalWhatsApp" href="https://wa.me/27838561252" class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Ask on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+        <div class="modal-content">
+            <button type="button" class="close-btn" id="closeShareModal" aria-label="Close share dialog">&times;</button>
+            <h3 id="shareModalTitle">Share This Project</h3>
+            <div class="social-icons">
+                <a id="shareWhatsApp" class="social-share-btn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">
+                    <i class="fa-brands fa-whatsapp" style="color: #1da851; font-size: 1.25rem;" aria-hidden="true"></i>
+                </a>
+                <a id="shareTwitter" class="social-share-btn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Share on X">
+                    <i class="fa-brands fa-x-twitter" style="color: #141418; font-size: 1.1rem;" aria-hidden="true"></i>
+                </a>
+                <a id="shareFacebook" class="social-share-btn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">
+                    <i class="fa-brands fa-facebook-f" style="color: #1877f2; font-size: 1.1rem;" aria-hidden="true"></i>
+                </a>
+            </div>
+            <div class="link-container">
+                <span class="link-text" id="shareLink"></span>
+                <button type="button" class="btn btn--ghost" id="copyShareLinkBtn" title="Copy share link" aria-label="Copy share link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                    </svg>
+                </button>
+            </div>
+            <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/27838561252?text=Hi%20Rammutle%20Enterprise%2C%20I%20would%20like%20to%20request%20a%20quote."
+        class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Rammutle Enterprise on WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <span>WhatsApp Quote</span>
+    </a>
 
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
-                <h3>About Us</h3>
+                <h3>Explore</h3>
                 <ul>
-                    <li><a href="#">Our Story</a></li>
-                    <li><a href="#">Team</a></li>
-                    <li><a href="#">Careers</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="team.html">Our Team</a></li>
                 </ul>
             </div>
             <div class="footer-column">
-                <h3>Customer Service</h3>
+                <h3>Get Started</h3>
                 <ul>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#projects">Featured Work</a></li>
+                    <li><a href="#contact">Request a Quote</a></li>
+                    <li><a href="tel:+27838561252">Call (+27) 83 856 1252</a></li>
                 </ul>
             </div>
             <div class="footer-column">
-                <h3>Connect With Us</h3>
+                <h3>Connect</h3>
                 <ul>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">Twitter</a></li>
-                    <li><a href="#">Instagram</a></li>
+                    <li><a href="https://wa.me/27838561252" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                    <li><a href="#contact">Vanderbijlpark, Gauteng</a></li>
+                    <li><a href="#contact">Mon&ndash;Fri: 9am &ndash; 5pm</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            © 2024 The RAMMUTLE Enterprise. All Rights Reserved.
+            &copy; <span id="footerYear">2026</span> The Rammutle Enterprise (Pty) Ltd. All Rights Reserved.
         </div>
     </footer>
 
-    <script src="MyComponent.js"></script>
-    <script src="script.js"></script>
+    <script src="MyComponent.js?v=2"></script>
+    <script src="script.js?v=2"></script>
 </body>
 
 </html>

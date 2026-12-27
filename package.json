@@ -1,0 +1,16 @@
+{
+  "name": "the-rammutle-enterprise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Rammutle Enterprise - Full-service construction company website",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check script.js && node --check MyComponent.js",
+    "lint": "node --check server.js && node --check script.js && node --check MyComponent.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

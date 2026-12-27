@@ -1,165 +1,204 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Meet the team at The Rammutle Enterprise - skilled professionals driving success in construction, design, and project management.">
+    <meta name="description"
+        content="Meet the leadership team at The Rammutle Enterprise - dedicated professionals driving quality construction, design, and project management in Vanderbijlpark and Gauteng.">
+    <meta property="og:title" content="Our Team | Rammutle Enterprise">
+    <meta property="og:description"
+        content="Meet the leaders behind The Rammutle Enterprise (Pty) Ltd.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0a0f'/%3E%3Ctext x='50%25' y='55%25' font-family='Arial,sans-serif' font-size='38' font-weight='700' fill='%23c9a96e' text-anchor='middle' dominant-baseline='middle'%3ER%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css">
-    <title>Rammutle ENTERPRISE: Team</title>
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css?v=2">
+    <title>Our Team | Rammutle Enterprise</title>
 </head>
+
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <nav class="navigation" aria-label="Main navigation">
+    <nav class="navigation navigation--solid" aria-label="Main navigation">
         <div class="logo">
             <a href="index.html" aria-label="Rammutle Enterprise Home">
                 <img src="Rammutle REDO.png" alt="Rammutle Enterprise Logo">
             </a>
         </div>
-        
-        <div class="nav-wrapper">
-            <div class="menu-toggle" aria-label="Toggle navigation menu" role="button" tabindex="0">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
 
-            <ul class="nav-menu">
+        <div class="nav-wrapper">
+            <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="primary-menu">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="team.html">Our Team</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-                <li><a href="tel:+27838561252" class="btn btn--secondary">Call Now</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="team.html" class="is-active">Our Team</a></li>
+                <li class="nav-cta-group">
+                    <a href="tel:+27838561252" class="btn btn--secondary btn--sm">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Now
+                    </a>
+                    <a href="index.html#contact" class="btn btn--primary btn--sm">Get a Quote</a>
+                </li>
             </ul>
         </div>
     </nav>
 
     <main id="main-content">
-    
-
-    <div class="about">
-                
-
-        <div class="about-content">
-            <h2>...More On Us</h2>
-            <p>THE RAMMUTLE ENTERPRISE (PTY) LTD, is a construction company which is a full-service provider for
-                building, painting and other projects.
-                We aim to provide high-quality construction services to residential and commercial clients. <br><br>Our
-                expertise lies in offering a wide range of construction services, building, painting, remodeling,
-                renovations, repairs and other construction projects.
-                With a dedicated team of skilled professionals and a commitment to excellence, we are confident in our
-                abiliy to exceed customer expectations and deliver exceptional results.
-                <br><br>Our team consists of experienced proffessionals in the construction industry, including
-                designers, builders carpenters and general handyman.
-                The owner/manager oversees day to day operations, project management and client relations thus insuring
-                smooth operations and exceptional service delivery.
-            </p>
-        </div>
-    </div>
-
-    <div class="values">
-        <div class="values-content">
-            <h3>Exceptional Quality</h3>
-            <p>We maintain the highest level of workmanship throughout all our projects, ensuring client satisfaction
-                and referrals
-            </p>
-        </div>
-        <div class="values-content">
-            <h3>Timely Completion</h3>
-            <p>We prioritise effectively managing projects and completing on or before the agreed deadline.
-            </p>
-        </div>
-        <div class="values-content">
-
-            <h3>Competitive Pricing</h3>
-            <p>By efficiently managing our resources and optimizing our processes, we offer competitive pricing while
-                maintaining client satisfaction.
-            </p>
-        </div>
-    </div>
-
-    <div class="team">
-
-        <h2>Meet The Trailblazers Driving Our Success</h2>
-
-        <div class="team-container">
-            <div class="team-content">
-                <img src="Pro. Profile Pic.jpg" alt="Member One">
-                <h3>Matshidiso P. Rammutle</h3>
-                <h4>Founder / Partner / CEO</h4>
-                <div class="icon2">
-                    <i class="fa-brands fa-facebook"></i>
-                    <i class="fa-brands fa-x-twitter"></i>
-                    <i class="fa-brands fa-linkedin"></i>
-                    <i class="fa-brands fa-instagram"></i>
-                </div>
-
+        <section class="team-hero">
+            <div class="team-hero-inner">
+                <span class="section-label section-label--light">About Rammutle Enterprise</span>
+                <h1>People Dedicated to Quality Workmanship</h1>
+                <p>Founded in Vanderbijlpark, The Rammutle Enterprise (Pty) Ltd brings together skilled builders, designers, and project leaders committed to finishing every job with pride.</p>
             </div>
-            <div class="team-content">
-                <img src="Pro. Profile Pic.jpg" alt="Member Two">
-                <h3>Tshitso Makunyane</h3>
-                <h4>Partner / Head-Designer</h4>
-                <div class="icon2">
-                    <i class="fa-brands fa-facebook"></i>
-                    <i class="fa-brands fa-x-twitter"></i>
-                    <i class="fa-brands fa-linkedin"></i>
-                    <i class="fa-brands fa-instagram"></i>
-                </div>
+        </section>
 
+        <section class="about-story-band">
+            <div class="about-story-inner">
+                <span class="section-label">Our Story</span>
+                <h2>Full-Service Construction, Done Properly</h2>
+                <p>The Rammutle Enterprise (Pty) Ltd is a full-service construction company specializing in building, painting, remodeling, renovations, and property repairs for both residential and commercial clients.</p>
+                <p>With a dedicated team of experienced professionals — including designers, builders, carpenters, and skilled handymen — we are equipped to exceed client expectations and deliver durable, high-quality results. Hands-on leadership oversees day-to-day operations, project scheduling, and client communication, ensuring smooth delivery from the first site visit to final handover.</p>
             </div>
-            <div class="team-content">
-                <img src="Pro. Profile Pic.jpg" alt="Member Three">
-                <h3>Molefe Sefatsa</h3>
-                <h4>Partner / Managing Director</h4>
-                <div class="icon2">
-                    <i class="fa-brands fa-facebook"></i>
-                    <i class="fa-brands fa-x-twitter"></i>
-                    <i class="fa-brands fa-linkedin"></i>
-                    <i class="fa-brands fa-instagram"></i>
+        </section>
+
+        <section class="values-band" aria-label="Company values">
+            <div class="values">
+                <div class="values-content">
+                    <h3>Exceptional Quality</h3>
+                    <p>We maintain the highest level of workmanship throughout every project, earning lasting client trust and repeat referrals.</p>
                 </div>
-
+                <div class="values-content">
+                    <h3>Timely Completion</h3>
+                    <p>We plan carefully and manage every phase closely so projects are completed on or before the agreed deadline.</p>
+                </div>
+                <div class="values-content">
+                    <h3>Competitive Pricing</h3>
+                    <p>By managing resources efficiently and quoting transparently, we offer fair, competitive pricing without cutting corners.</p>
+                </div>
             </div>
-        </div>
-    </div>
+        </section>
 
+        <section class="team">
+            <span class="section-label">Leadership</span>
+            <h2>Meet the Team Driving Our Success</h2>
+            <p class="team-subtitle">Hands-on partners overseeing every stage of your build, design, and project delivery.</p>
 
+            <div class="team-container">
+                <article class="team-content">
+                    <div class="team-avatar-wrap">
+                        <img src="Pro. Profile Pic.jpg" alt="Matshidiso P. Rammutle" loading="lazy">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Matshidiso P. Rammutle</h3>
+                        <h4>Founder / Partner / CEO</h4>
+                        <p class="team-bio">Leads overall company vision, client partnerships, and quality standards across residential and commercial builds.</p>
+                        <div class="icon2">
+                            <a href="https://wa.me/27838561252" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                            <a href="tel:+27838561252" aria-label="Call Rammutle Enterprise"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                            <a href="index.html#contact" aria-label="Send an inquiry"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="team-content">
+                    <div class="team-avatar-wrap">
+                        <img src="Pro. Profile Pic.jpg" alt="Tshitso Makunyane" loading="lazy">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Tshitso Makunyane</h3>
+                        <h4>Partner / Head Designer</h4>
+                        <p class="team-bio">Oversees visual direction, spatial layouts, color consulting, and design detailing for renovations and new builds.</p>
+                        <div class="icon2">
+                            <a href="https://wa.me/27838561252" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                            <a href="tel:+27838561252" aria-label="Call Rammutle Enterprise"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                            <a href="index.html#contact" aria-label="Send an inquiry"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="team-content">
+                    <div class="team-avatar-wrap">
+                        <img src="Pro. Profile Pic.jpg" alt="Molefe Sefatsa" loading="lazy">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Molefe Sefatsa</h3>
+                        <h4>Partner / Managing Director</h4>
+                        <p class="team-bio">Coordinates daily site operations, contractor teams, budgets, and milestone schedules to keep every build on track.</p>
+                        <div class="icon2">
+                            <a href="https://wa.me/27838561252" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                            <a href="tel:+27838561252" aria-label="Call Rammutle Enterprise"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                            <a href="index.html#contact" aria-label="Send an inquiry"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="cta-banner-inner">
+                <span class="section-label section-label--light">Start Your Project</span>
+                <h2>Ready to Work With Our Team?</h2>
+                <p>Get in touch for a free, no-obligation site assessment and itemized quote anywhere in Vanderbijlpark, the Vaal Triangle, or Gauteng.</p>
+                <div class="cta-banner-actions">
+                    <a href="index.html#contact" class="btn btn--primary btn--lg">Request a Free Quote</a>
+                    <a href="https://wa.me/27838561252?text=Hi%20Rammutle%20Enterprise%2C%20I%20would%20like%20to%20request%20a%20quote."
+                        class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Us
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <a href="https://wa.me/27838561252?text=Hi%20Rammutle%20Enterprise%2C%20I%20would%20like%20to%20request%20a%20quote."
+        class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Rammutle Enterprise on WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <span>WhatsApp Quote</span>
+    </a>
 
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
-                <h3>About Us</h3>
+                <h3>Explore</h3>
                 <ul>
-                    <li><a href="#">Our Story</a></li>
-                    <li><a href="#">Team</a></li>
-                    <li><a href="#">Careers</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="team.html">Our Team</a></li>
                 </ul>
             </div>
             <div class="footer-column">
-                <h3>Customer Service</h3>
+                <h3>Get Started</h3>
                 <ul>
-                    <li><a href="#">Contact</a></li>
-                    <li> <a href="">Privacy Policy</a></li>
-                    <li><a href="">Terms & Conditions</a></li>
+                    <li><a href="index.html#projects">Featured Work</a></li>
+                    <li><a href="index.html#contact">Request a Quote</a></li>
+                    <li><a href="tel:+27838561252">Call (+27) 83 856 1252</a></li>
                 </ul>
             </div>
             <div class="footer-column">
-                <h3>Connect With Us</h3>
+                <h3>Connect</h3>
                 <ul>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">Twitter</a></li>
-                    <li><a href="#">Instagram</a></li>
+                    <li><a href="https://wa.me/27838561252" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                    <li><a href="index.html#contact">Vanderbijlpark, Gauteng</a></li>
+                    <li><a href="index.html#contact">Mon&ndash;Fri: 9am &ndash; 5pm</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            © 2024 The RAMMUTLE Enterprise. All Rights Reserved.
+            &copy; <span id="footerYear">2026</span> The Rammutle Enterprise (Pty) Ltd. All Rights Reserved.
         </div>
     </footer>
-    <script src="MyComponent.js"></script>
-    <script src="script.js"></script>
+
+    <script src="MyComponent.js?v=2"></script>
+    <script src="script.js?v=2"></script>
 </body>
 
 </html>

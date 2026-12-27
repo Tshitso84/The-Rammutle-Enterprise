@@ -42,6 +42,9 @@
                 const nameInput = document.getElementById('name');
                 if (nameInput) nameInput.focus({ preventScroll: true });
             }, 500);
+        } else {
+            const query = serviceName ? '?service=' + encodeURIComponent(serviceName) : '';
+            window.location.href = 'contact.html' + query;
         }
     }
 
@@ -108,7 +111,8 @@
     function openShareModal(title) {
         if (!shareModal) return;
         const baseUrl = window.location.origin + window.location.pathname;
-        const shareUrl = baseUrl + '#projects';
+        const isProjectsPage = /\/projects(\.html)?$/i.test(window.location.pathname);
+        const shareUrl = isProjectsPage ? baseUrl : baseUrl + '#projects';
         const shareText = (title ? title + ' — ' : '') + 'The Rammutle Enterprise (Construction, Painting & Remodeling)';
 
         const linkEl = document.getElementById('shareLink');

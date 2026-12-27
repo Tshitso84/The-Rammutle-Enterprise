@@ -330,9 +330,60 @@
         });
     }
 
+    // Pre-select service dropdown from ?service= query string (multipage contact routing)
+    function initServiceFromQuery() {
+        const serviceSelect = document.getElementById('service');
+        if (!serviceSelect || typeof URLSearchParams === 'undefined') return;
+        const params = new URLSearchParams(window.location.search);
+        const requested = params.get('service');
+        if (!requested) return;
+        const matched = Array.from(serviceSelect.options).find(function (opt) {
+            return opt.value.toLowerCase() === requested.toLowerCase();
+        });
+        if (matched) {
+            serviceSelect.value = matched.value;
+        }
+    }
+
+    // Category filter tabs on projects.html
+    function initProjectFilters() {
+        const filterBtns = document.querySelectorAll('.project-filter-btn');
+        const cards = document.querySelectorAll('.projects-grid .project-card');
+        const countEl = document.getElementById('projectCount');
+        if (filterBtns.length === 0 || cards.length === 0) return;
+
+        function applyFilter(category) {
+            let visible = 0;
+            cards.forEach(function (card) {
+                const cardCat = (card.getAttribute('data-category') || '').trim();
+                const show = category === 'All' || cardCat === category;
+                card.style.display = show ? '' : 'none';
+                if (show) visible += 1;
+            });
+            filterBtns.forEach(function (btn) {
+                const active = btn.getAttribute('data-filter') === category;
+                btn.classList.toggle('is-active', active);
+                btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            if (countEl) {
+                countEl.textContent = visible + (visible === 1 ? ' project' : ' projects');
+            }
+        }
+
+        filterBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                applyFilter(btn.getAttribute('data-filter') || 'All');
+            });
+        });
+
+        applyFilter('All');
+    }
+
     function init() {
         initHeroSlideshow();
         initContactForm();
+        initServiceFromQuery();
+        initProjectFilters();
     }
 
     if (document.readyState === 'loading') {

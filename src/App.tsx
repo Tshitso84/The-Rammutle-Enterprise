@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { useState, type ReactNode } from 'react';
+import { BrowserRouter, HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { Footer } from './components/Footer';
 import { Navbar } from './components/Navbar';
@@ -14,13 +14,23 @@ import { ProjectsPage } from './pages/ProjectsPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { TeamPage } from './pages/TeamPage';
 
+function AppRouter({ children }: { children: ReactNode }) {
+  const isStaticPagesHost =
+    typeof window !== 'undefined' && window.location.hostname.endsWith('github.io');
+
+  if (isStaticPagesHost) {
+    return <HashRouter>{children}</HashRouter>;
+  }
+  return <BrowserRouter>{children}</BrowserRouter>;
+}
+
 export function App() {
   const { likedSet, toggleLike } = useSavedProjects();
   const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
   const [sharingProject, setSharingProject] = useState<ProjectItem | null>(null);
 
   return (
-    <BrowserRouter>
+    <AppRouter>
       <ScrollManager />
       <a href="#main-content" className="skip-link">
         Skip to main content
@@ -64,7 +74,7 @@ export function App() {
 
       <ProjectModal project={activeProject} onClose={() => setActiveProject(null)} />
       <ShareModal project={sharingProject} onClose={() => setSharingProject(null)} />
-    </BrowserRouter>
+    </AppRouter>
   );
 }
 

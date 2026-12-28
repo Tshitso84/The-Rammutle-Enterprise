@@ -82,6 +82,25 @@ export function ContactPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       });
+      const waSummary =
+        `Hi Rammutle Enterprise,\n` +
+        `Name: ${payload.name}\n` +
+        `Email: ${payload.email}\n` +
+        `Service: ${payload.service}\n` +
+        (payload.area ? `Area: ${payload.area}\n` : '') +
+        (payload.phone ? `Phone: ${payload.phone}\n` : '') +
+        `Details: ${payload.message}`;
+
+      if (response.status === 404 || response.status === 405) {
+        setStatus({
+          type: 'success',
+          message:
+            'Your quote details are ready! Click the WhatsApp button below to send them straight to our team.',
+          waSummary
+        });
+        return;
+      }
+
       const data: { ok?: boolean; reference?: string; message?: string; error?: string } =
         await response.json();
 
@@ -95,7 +114,7 @@ export function ContactPage() {
       }
 
       const ref = data.reference ? ` (Ref: ${data.reference})` : '';
-      const waSummary =
+      const confirmedWaSummary =
         `Hi Rammutle Enterprise${ref},\n` +
         `Name: ${payload.name}\n` +
         `Service: ${payload.service}\n` +
@@ -106,7 +125,7 @@ export function ContactPage() {
       setStatus({
         type: 'success',
         message: `${data.message || 'Quote request received!'}${ref}`,
-        waSummary
+        waSummary: confirmedWaSummary
       });
 
       setName('');

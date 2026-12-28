@@ -27,8 +27,10 @@ export function ShareModal({ project, onClose }: ShareModalProps) {
 
   if (!project) return null;
 
-  const baseUrl = window.location.origin + window.location.pathname;
-  const shareUrl = window.location.pathname === '/projects' ? baseUrl : `${window.location.origin}/projects`;
+  const isStaticPagesHost = window.location.hostname.endsWith('github.io');
+  const shareUrl = isStaticPagesHost
+    ? `${window.location.origin}${window.location.pathname}#/projects`
+    : `${window.location.origin}/projects`;
   const shareText = `${project.title} — The Rammutle Enterprise (Construction, Painting & Remodeling)`;
 
   async function handleCopy() {

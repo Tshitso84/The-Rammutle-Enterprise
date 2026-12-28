@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
 
 /* =========================================================
    Rammutle Enterprise — Daylight Architectural Design System
@@ -44,89 +45,91 @@
     --t-norm: 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: var(--nav-h);
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
+@layer base {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
     }
-}
 
-body {
-    font-family: var(--font-body);
-    background: var(--canvas);
-    color: var(--ink);
-    line-height: 1.62;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: var(--nav-h);
+    }
 
-h1, h2, h3, h4 {
-    font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    line-height: 1.06;
-    text-wrap: balance;
-}
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
 
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
 
-a {
-    color: inherit;
-    text-decoration: none;
-}
+    body {
+        font-family: var(--font-body);
+        background: var(--canvas);
+        color: var(--ink);
+        line-height: 1.62;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
 
-ul {
-    list-style: none;
-}
+    h1, h2, h3, h4 {
+        font-family: var(--font-display);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1.06;
+        text-wrap: balance;
+    }
 
-button,
-input,
-select,
-textarea {
-    font-family: inherit;
-    font-size: inherit;
-}
+    img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
 
-button {
-    border: none;
-    background: transparent;
-    cursor: pointer;
-}
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
 
-::selection {
-    background: rgba(29, 78, 216, 0.16);
-    color: var(--navy);
-}
+    ul {
+        list-style: none;
+    }
 
-:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: var(--radius-xs);
+    button,
+    input,
+    select,
+    textarea {
+        font-family: inherit;
+        font-size: inherit;
+    }
+
+    button {
+        border: none;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    ::selection {
+        background: rgba(29, 78, 216, 0.16);
+        color: var(--navy);
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+        border-radius: var(--radius-xs);
+    }
 }
 
 .sr-only {
@@ -747,12 +750,23 @@ button {
    Subpage Editorial Header (Services, Projects, Team, Contact)
    ========================================================= */
 .page-header {
-    background: var(--concrete);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: var(--concrete);
+    background-image:
+        linear-gradient(105deg, rgba(241, 243, 245, 0.74) 0%, rgba(241, 243, 245, 0.52) 52%, rgba(241, 243, 245, 0.68) 100%),
+        url('./assets/images/page_header_concrete_1798443513273.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
     border-bottom: 1px solid var(--line);
     padding: clamp(3.5rem, 6vw, 5.25rem) 5% clamp(2.75rem, 4.5vw, 3.75rem);
 }
 
 .page-header-inner {
+    position: relative;
+    z-index: 1;
     max-width: var(--container);
     margin: 0 auto;
     display: grid;
@@ -775,7 +789,7 @@ button {
 .page-header p {
     font-size: 1.02rem;
     line-height: 1.68;
-    color: var(--ink-muted);
+    color: #374151;
     max-width: 44ch;
     justify-self: end;
 }
@@ -1558,16 +1572,11 @@ button {
 }
 
 .form-status {
-    display: none;
     padding: 1rem 1.15rem;
     border-radius: var(--radius-xs);
     margin-bottom: 1.25rem;
     font-size: 0.92rem;
     line-height: 1.55;
-}
-
-.form-status.is-visible {
-    display: block;
 }
 
 .form-status--success {
@@ -1717,7 +1726,7 @@ button {
    Modals (Project Detail & Share)
    ========================================================= */
 .modal {
-    display: none;
+    display: flex;
     position: fixed;
     inset: 0;
     background: rgba(15, 28, 46, 0.68);
@@ -1726,10 +1735,6 @@ button {
     align-items: center;
     padding: 1rem;
     z-index: 2000;
-}
-
-.modal.active {
-    display: flex;
 }
 
 .modal-content {

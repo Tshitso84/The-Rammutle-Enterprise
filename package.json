@@ -3,14 +3,33 @@
   "version": "1.0.0",
   "private": true,
   "description": "The Rammutle Enterprise - Full-service construction company website",
-  "main": "server.js",
+  "type": "module",
+  "main": "server.ts",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
-    "build": "node --check server.js && node --check script.js && node --check MyComponent.js",
-    "lint": "node --check server.js && node --check script.js && node --check MyComponent.js"
+    "dev": "tsx server.ts",
+    "start": "node server.ts",
+    "build": "vite build",
+    "lint": "tsc --noEmit && eslint eslint.config.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "express": "^5.3.0",
+    "globals": "^17.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6"
   }
 }

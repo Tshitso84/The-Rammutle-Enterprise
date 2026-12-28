@@ -167,6 +167,27 @@ app.post('/api/contact', (req: Request, res: Response) => {
   });
 });
 
+const DEFAULT_PUBLIC_BASE = 'https://tshitso84.github.io/The-Rammutle-Enterprise';
+
+function resolvePublicBaseUrl(req: Request): string {
+  const configured = (process.env.APP_URL || '').trim().replace(/\/+$/, '');
+  if (configured) return configured;
+
+  const rawProto = req.headers['x-forwarded-proto'];
+  const proto = (Array.isArray(rawProto) ? rawProto[0] : rawProto || req.protocol || 'https')
+    .split(',')[0]
+    .trim();
+  const rawHost = req.headers['x-forwarded-host'] || req.get('host');
+  const host = (Array.isArray(rawHost) ? rawHost[0] : rawHost || '').split(',')[0].trim();
+  if (!host) return DEFAULT_PUBLIC_BASE;
+  return `${proto}://${host}`;
+}
+
+function injectSocialOrigin(html: string, req: Request): string {
+  const baseUrl = resolvePublicBaseUrl(req);
+  return html.replaceAll(DEFAULT_PUBLIC_BASE, baseUrl);
+}
+
 async function startServer() {
   if (!IS_PROD) {
     const { createServer } = await import('vite');
@@ -175,20 +196,37 @@ async function startServer() {
         middlewareMode: true,
         hmr: false
       },
-      appType: 'spa'
+      appType: 'custom'
     });
     app.use(vite.middlewares);
+
+    app.use(async (req: Request, res: Response, next: NextFunction) => {
+      if (req.method !== 'GET' || path.extname(req.path)) {
+        return next();
+      }
+      try {
+        const rawTemplate = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf-8');
+        const transformed = await vite.transformIndexHtml(req.originalUrl, rawTemplate);
+        const html = injectSocialOrigin(transformed, req);
+        res.status(200).set({ 'Content-Type': 'text/html' }).end(html);
+      } catch (err) {
+        vite.ssrFixStacktrace(err as Error);
+        next(err);
+      }
+    });
   } else {
     app.use(express.static(DIST_DIR, {
-      index: 'index.html',
+      index: false,
       maxAge: '1h'
     }));
     app.use((req: Request, res: Response) => {
       if (req.method === 'GET' && !path.extname(req.path)) {
         const indexPath = path.join(DIST_DIR, 'index.html');
         if (fs.existsSync(indexPath)) {
+          const rawHtml = fs.readFileSync(indexPath, 'utf-8');
+          const html = injectSocialOrigin(rawHtml, req);
           res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
-          return res.sendFile(indexPath);
+          return res.status(200).set({ 'Content-Type': 'text/html' }).send(html);
         }
       }
       return res.status(404).send('Not found');
